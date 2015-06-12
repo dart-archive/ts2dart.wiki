@@ -2,7 +2,7 @@
 
 Support is experimental - expect bugs.
 
-You can find the supported façade methods [in facade_converter.ts](lib/facade_converter.ts#L88).
+You can find the supported, builtin façade methods [in facade_converter.ts](lib/facade_converter.ts#L88).
 
 Currently supported:
 * [x] `Array.push` ==> `List.add`
