@@ -1,4 +1,4 @@
-`ts2dart` supports automatically translating "façade" methods, i.e. translating certain methods of well known types from JavaScript/TypeScript into their Dart equivalents.
+`ts2dart` supports automatically translating "façade" methods, i.e. translating certain methods of well known types from JavaScript/TypeScript into their Dart equivalents. This mode is configurable and enabled using the option `translateBuiltins`.
 
 Support is experimental - expect bugs.
 
