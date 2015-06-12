@@ -29,3 +29,29 @@ var m = new Map<string, number>();
 m.set('answer', 42);
 console.log(m.get('answer'));
 ```
+
+## Fixing Untyped property access errors
+
+To handle builtins, `ts2dart` has to know which calls to e.g. `get` are on `Map`, and which are on some unrelated object and should not be translated. If your code contains a `get` call on an unknown type (`any` in TypeScript), `ts2dart` will give an error like this:
+
+```
+[16:39:36] TS2DartError: [TSToDartTranspiler]: angular2/my/file.ts:79:37: Untyped property access to "get" which could be a special ts2dart builtin. Please add type declarations to disambiguate.
+```
+
+Your code probably looks somewhat like this:
+
+```ts
+var x;
+// ... some code, maybe setting `x` to a value ...
+
+var sth = x.get('something');
+```
+
+To fix the problem, add a type declaration to `x`, so that the expression that you call `get` on has a known, specific type:
+
+```
+var x: Injector;
+// ... rest of the code is unchanged
+```
+
+The same applies to `push`, `map`, and so on.
