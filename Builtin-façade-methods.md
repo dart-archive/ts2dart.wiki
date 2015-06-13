@@ -11,6 +11,9 @@ Currently supported:
 * [x] `Array.isArray` ==> `... is List`
 * [x] `Map.get` ==> `...[...]`
 * [x] `Map.set` ==> `...[...] = ...`
+* [x] `/regexp/` ==> `new RegExp(\r'regexp')`
+* [x] `RegExp.test` ==> `RegExp.hasMatch`
+* [x] `RegExp.exec` ==> `RegExp.allMatches(...).toList()`
 * `CONST_EXPR`, `forwardRef` as we had before, but with more precision.
 
 Meaning you should be able to just write:
