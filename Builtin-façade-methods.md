@@ -9,8 +9,9 @@ Currently supported:
 * [x] `Array.map` ==> `List.map(...).toList()`
 * [x] `Array.concat` ==> `new List.from(...)..addAll(...)`
 * [x] `Array.isArray` ==> `... is List`
-* [x] `Map.get` ==> `...[...]`
-* [x] `Map.set` ==> `...[...] = ...`
+* [x] `Map.get(k)` ==> `m[k]`
+* [x] `Map.set(k, v)` ==> `m[k] = v;`
+* [x] `Map.has(k)` ==> `m.contains(k)`
 * [x] `/regexp/` ==> `new RegExp(\r'regexp')`
 * [x] `RegExp.test` ==> `RegExp.hasMatch`
 * [x] `RegExp.exec` ==> `RegExp.allMatches(...).toList()`
